@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-forest: #0B1510;
+  --color-forest-dark: #050A07;
+  --color-forest-light: #1B2B21;
+  --color-gold: #C5A059;
+  --color-gold-light: #DFCA9B;
+  --color-gold-dark: #9B7836;
+  --color-cream: #E8E1D5;
+  --color-cream-dark: #D1C9BD;
+  --color-earthy: #E8E1D5;
+}
+
+@layer base {
+  body {
+    @apply bg-forest text-cream font-sans antialiased selection:bg-gold selection:text-forest-dark;
+  }
+}
+
+.glass {
+  background: rgba(27, 43, 33, 0.7);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+.hero-gradient {
+  background: linear-gradient(to bottom, rgba(11, 21, 16, 0.3) 0%, rgba(11, 21, 16, 1) 100%);
+}
+
+.gold-border {
+  border-color: rgba(197, 160, 89, 0.3);
+}
+
+/* Custom scrollbar for an elegant feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05140E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5A059;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #DFCA9B;
+}
+
+/* Smooth motion custom easing */
+.ease-royal {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
